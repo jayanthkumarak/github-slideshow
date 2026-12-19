@@ -1,5 +1,7 @@
 GEM
   remote: https://rubygems.org/
+  remote: https://patch.socket.dev/patch-registry/gem/5b5b4a8a-3b86-4478-ad2a-ea850c970a1d/c1930f1c-8f2e-4345-9239-a1dead4e8962/
+  remote: https://patch.socket.dev/patch-registry/gem/f966304d-57d7-4bcb-ba82-7fecf786813c/a24629ce-83d3-4cdb-a648-b5978170249d/
   specs:
     activesupport (4.2.10)
       i18n (~> 0.7)
@@ -256,6 +258,8 @@ PLATFORMS
 DEPENDENCIES
   github-pages (>= 148)
   html-proofer (>= 3.7.2)
+  kramdown (= 1.17.0)!
+  nokogiri (= 1.8.5)!
   tzinfo-data
 
 BUNDLED WITH
